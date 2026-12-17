@@ -1,0 +1,17 @@
+# Dépendances
+Backend/node_modules/
+frontend/node_modules/
+
+# Logs et divers
+npm-debug.log*
+.env
+!.env.example
+
+# Dossiers d'outils
+.vite/
+.vs/
+frontend/echo
+
+# Photos envoyées par les utilisateurs pendant les tests
+Backend/public/photos/*
+!Backend/public/photos/.gitkeep

@@ -1,0 +1,194 @@
+@font-face {
+    font-family: 'Josefin Sans';
+    src: url(../../fonts/Josefin_Sans/JosefinSans-VariableFont_wght.ttf) format(truetype);
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Josefin Sans';
+}
+
+body {
+  background: #f7f7f7;
+  color: #333;
+}
+
+.conteneur-profil {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+
+.entete-profil {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.entete-profil img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #ffe066; 
+}
+
+
+.infos-profil h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.age-ville {
+  font-size: 16px;
+  color: #777;
+  margin-top: 4px;
+}
+
+.bio {
+  margin-top: 12px;
+  line-height: 1.5;
+  color: #444;
+}
+
+
+.infos-supplementaires p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+
+.interets {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.etiquette-interet {
+  background: #e0f0ff;
+  color: #0077cc;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+.bouton-modifier {
+  margin-top: 25px;
+  background: #8b5cf6; 
+  color: white;
+  padding: 12px 26px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.bouton-modifier:hover {
+  background: #7c3aed;
+}
+
+.bouton-annuler {
+  margin-top: 15px;
+  background: red;
+  margin-left: 3%;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.bouton-annuler:hover {
+  background: #888;
+}
+
+
+.edition-profil {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-top: 20px;
+}
+
+.zone-texte-edition {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+
+.conteneur-interets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.pilule-interet {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #bbb;
+  background: #f2f2f2;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pilule-interet:hover {
+  background: #e6e6e6;
+}
+
+.pilule-interet.selectionne {
+  background: #8b5cf6;
+  color: white;
+  border-color: #8b5cf6;
+}
+
+
+
+.interet-pill {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.interet-pill.selected {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.interets-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.interets-titre {
+  font-weight: bold;
+  margin-bottom: 8px;
+}

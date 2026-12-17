@@ -1,0 +1,131 @@
+@font-face {
+    font-family: Josefin Sans;
+    src: url(../../fonts/Josefin_Sans/JosefinSans-VariableFont_wght.ttf) format(truetype);
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    margin: 0;
+}
+
+#headeraccueil{
+    background-image: url("../../images/pexels-asadphoto-1024981.jpg");
+    background-size: cover;
+    background-position: center bottom;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+#haut{
+    display: flex;
+    align-items: center;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+
+#nommarque{
+    font-family: 'Josefin Sans';
+    font-weight: bold;
+    font-size: 80px;
+}
+
+#droit{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap:15px;
+    font-family: 'Josefin Sans';
+    margin-right: 20px;
+}
+
+.bouttonc{
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+    border: none;
+    outline: none;
+    
+    font-family: 'Josefin Sans';
+    background-color: black;
+    color: white;
+    font-size: 26px;
+    border-radius: 13px;
+    padding: 13px;
+    cursor: pointer;
+}
+
+.bouttonc:hover{
+    transform: scale(1.05);
+    color: black;
+    background-color: #87CEEB;
+}
+
+#bas{
+    margin-top: auto;
+    font-family: 'Josefin Sans';
+    font-size: 76px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+#nom{
+    font-size: 40px;
+}
+
+
+
+main{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-bottom: 30px;
+
+    font-family: 'Josefin Sans';
+    font-size: 25px;
+}
+
+#c1{
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.titre{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+#c11 {
+    display: flex;
+    flex-direction: column;
+}
+
+#c2{
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding-bottom: 50px;
+    padding-top: 55px;
+}
+
+#c22 {
+    display: flex;
+    flex-direction: column;
+}
+
+.ex{
+    border-radius: 10px;
+}
+
+#c3{
+    padding-top: 35px;
+    text-align: center;
+}

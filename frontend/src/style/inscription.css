@@ -1,0 +1,174 @@
+@font-face {
+    font-family: 'Josefin Sans';
+    src: url(../../fonts/Josefin_Sans/JosefinSans-VariableFont_wght.ttf) format(truetype);
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+.inscription-page {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #ffffff;
+    padding-bottom: 100px;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.inscription-page h2, 
+.inscription-page p, 
+.inscription-page .logo-text,
+.inscription-page .interet-pill {
+    font-family: 'Josefin Sans', sans-serif;
+    color: #000000;
+}
+
+.inscription-container {
+    background-color: #f5f5f5;
+    width: 100%;
+    max-width: 500px; 
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.inscription-page .inscription-form input,
+.inscription-page .inscription-form select {
+    font-family: 'Josefin Sans', sans-serif;
+    width: 100% !important;  
+    padding: 15px;      
+    border: 1px solid #000000; 
+    border-radius: 0;          
+    font-size: 1rem;
+    color: #000000 !important;
+    background-color: #ffffff; 
+    box-sizing: border-box;
+    outline: none;           
+}
+
+.date-group {
+    width: 100%; 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 10px;
+}
+
+#imagetop {
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+#imaget {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+.logo-text {
+    font-weight: 800;
+    font-size: 3.5rem;
+    margin-bottom: 5px;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.interets-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 8px;       
+    justify-content: center;
+}
+
+.interet-pill {
+    background-color: transparent;
+    border: 1px solid #000000;
+    padding: 8px 16px;
+    border-radius: 20px; 
+    cursor: pointer;
+}
+
+.interet-pill.selected {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.interets-titre {
+    padding-bottom: 20px;
+}
+
+.submit-btn {
+    font-family: 'Josefin Sans', sans-serif;
+    background-color: #000000; 
+    color: #ffffff;             
+    border: 2px solid #000000; 
+    padding: 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%; 
+    transition: all 0.3s ease; 
+}
+
+.submit-btn:hover {
+    background-color: #ffffff; 
+    color: #000000;
+}
+
+.input-with-unit {
+    position: relative;
+    width: 100%;
+    display: flex;           
+    align-items: center;      
+}
+
+.input-with-unit input {
+    padding-right: 50px !important;
+    margin-bottom: 0;               
+}
+
+.input-with-unit .unit {
+    position: absolute;
+    right: 15px;      
+    top: 50%;          
+    transform: translateY(-50%);
+    color: #555;
+    font-weight: bold;
+    font-family: 'Josefin Sans', sans-serif;
+    pointer-events: none; 
+}
+
+.error-text {
+    color: #ff0000;
+    font-size: 0.85rem;
+    text-align: left;
+    margin-top: 5px;
+    display: block;
+    font-weight: 500;
+}
+
+.inscription-page .inscription-form input.input-error,
+.inscription-page .inscription-form select.input-error {
+    border: 2px solid #ff0000 !important;
+    background-color: #fffafa;
+}
+
+.input-error + .unit {
+    color: #ff0000;
+}
+
+.server-error-container {
+    background-color: #ffe6e6;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
